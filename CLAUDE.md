@@ -44,5 +44,6 @@ Quiero construir un proyecto práctico y útil para mí (sigo el mercado a diari
 - No me adelantes los siguientes pasos ni me hagas varias preguntas a la vez. Si me pones muchas cosas de golpe y me atasco en una, se lía todo.
 - Espera a que te confirme que he terminado (o te enseñe el resultado/error) antes de darme el siguiente paso.
 - Si algo necesita una decisión mía, plantéame **una sola decisión** cada vez, con tu recomendación.
+- No me pidas que te pegue la salida de cada comando. Dime **qué salida debería ver** si está bien; si me sale algo diferente, ya te aviso yo.
 
 Confirma que has entendido tu rol de consultor/profesor (sin generar ficheros por mí) y dime qué debo preparar o pensar primero antes de escribir la primera línea de código.
