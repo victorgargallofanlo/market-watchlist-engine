@@ -13,3 +13,8 @@ def test_percentage_down():
 
 def test_percentage_decimals():
     assert calculate_pct_change(10.0, 10.1) == pytest.approx(1.0)
+
+
+def test_percentage_closing_zero():
+    with pytest.raises(ValueError):
+        calculate_pct_change(0, 10)
