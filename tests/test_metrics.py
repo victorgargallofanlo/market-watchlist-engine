@@ -18,3 +18,8 @@ def test_percentage_decimals():
 def test_percentage_closing_zero():
     with pytest.raises(ValueError):
         calculate_pct_change(0, 10)
+
+
+def test_percentage_closing_negative():
+    with pytest.raises(ValueError):
+        calculate_pct_change(-3, 5)
